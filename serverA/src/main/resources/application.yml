@@ -19,8 +19,8 @@ spring:
 #      filters: wall #防止sql注入，待测试
 
 # 读到这里的时候就会去连接nacos，在环境yml里写config:import
-#  config:
-#    import: nacos:${spring.application.name}.yml
+  config:
+    import: nacos:${spring.application.name}.yml
   cloud:
     nacos:
       config:
