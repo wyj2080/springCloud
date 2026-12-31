@@ -17,8 +17,10 @@ spring:
 #      min-idle: 8 #池中维护的最小空闲连接数
 #      max-wait: 6000 #等待池中对象，设置1好像也不报错
 #      filters: wall #防止sql注入，待测试
-  config:
-    import: nacos:${spring.application.name}.yml
+
+# 读到这里的时候就会去连接nacos，在环境yml里写config:import
+#  config:
+#    import: nacos:${spring.application.name}.yml
   cloud:
     nacos:
       config:
